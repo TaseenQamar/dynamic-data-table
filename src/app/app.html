@@ -4,7 +4,6 @@
     <div class="tabs">
       <h2>Cost Center Report</h2>
     </div>
-
     <div class="actions">
       <div class="nav-pill">
         <button class="refresh nav-btn pill" (click)="reloadData()" title="Reload">
@@ -24,15 +23,9 @@
       <!-- Kept material buttons removed to avoid duplicates -->
     </div>
   </div>
-
-  <!-- Filters -->
-
-
-  <!-- Title and Search -->
   <div class="report-header">
     <div>
       <mat-form-field class="input-search margin-right-8">
-        <!-- <mat-label>Search</mat-label> -->
         <input placeholder="Search" matInput (input)="onQuickFilter($event)" />
         <button mat-icon-button matSuffix>
           <mat-icon>search</mat-icon>
@@ -40,7 +33,6 @@
       </mat-form-field>
 
       <mat-form-field class="input-search margin-right-8 margin-left-8">
-        <!-- <mat-label>Ledger Name</mat-label> -->
         <input placeholder="Ledger Name" matInput (input)="onLedgerFilter($event)" />
         <button mat-icon-button matSuffix>
           <mat-icon>search</mat-icon>
