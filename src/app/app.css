@@ -24,6 +24,19 @@
     text-transform: none;
 }
 
+.tabs{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.tabs {
+    mat-icon {
+        font-size: 40px;
+        height: 40px;
+        width: 40px;
+    }
+}
+
 .toolbar .tabs .active {
     color: #fff;
     border-bottom: 2px solid #4cafef;
