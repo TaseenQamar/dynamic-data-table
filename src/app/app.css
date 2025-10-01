@@ -1,0 +1,1103 @@
+.report-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background: transparent;
+    color: #fff;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Toolbar */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-image: linear-gradient(310deg, #5e72e4, #5e72e4); */
+    padding: 0.4rem 1.5rem;
+    border-color: #ffffff14 !important;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.toolbar .tabs button {
+    color: #ccc;
+    font-size: 0.85rem;
+    text-transform: none;
+}
+
+.toolbar .tabs .active {
+    color: #fff;
+    border-bottom: 2px solid #4cafef;
+}
+
+.actions button {
+    color: #ccc;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.input-search.mat-form-field {
+    min-width: 160px;
+    height: 40px;
+}
+
+/* Report Header */
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    /* background: #fff; */
+}
+
+.report-header h2 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.report-header div:nth-child(1){
+    display: flex;
+    /* gap: 16px; */
+}
+
+/* Grid */
+.grid {
+    flex: 1;
+    width: 100%;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4rem 1rem;
+    background: #3b3b4f;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.footer .right {
+    text-align: right;
+}
+
+.filters-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+mat-form-field input.mat-mdc-input-element,
+mat-form-field .mat-mdc-select-value,
+mat-form-field textarea.mat-mdc-input-element {
+    color: #000 !important;
+    /* black text */
+    caret-color: #000 !important;
+    font-size: 14px;
+    /* black cursor */
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-header-cell,
+:host ::ng-deep .ag-theme-quartz .ag-header-group-cell {
+    line-height: 40px !important;
+    height: 40px !important;
+}
+
+::ng-deep .ag-header.ag-header-allow-overflow .ag-header-row {
+    background: rgb(191 191 194 / 15%);
+}
+
+.margin-right-8 {
+    margin-right: 8px;
+}
+
+.margin-left-8 {
+    margin-left: 8px !important;
+}
+
+::ng-deep .mat-mdc-form-field-bottom-align {
+    display: none;
+}
+
+::ng-deep .second-header-dropdown-fields .mat-mdc-form-field-infix {
+    width: 120px;
+}
+
+::ng-deep .mat-mdc-option.mat-mdc-option-active.mdc-list-item {
+    background-color: #5e72e4 !important;
+    color: #fff;
+}
+
+::ng-deep .mat-mdc-option.mdc-list-item {
+    margin: 0 2px;
+    border-radius: 6px;
+    margin-bottom: 2px;
+}
+
+:host ::ng-deep div.mat-mdc-select-panel {
+    padding: 2px 0 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18) !important;
+}
+
+:host ::ng-deep .mat-mdc-option.mdc-list-item:hover {
+    background-color: #eef2ff !important;
+}
+
+:host ::ng-deep .mat-mdc-option[aria-selected="true"],
+:host ::ng-deep .mat-mdc-option.mdc-list-item.mdc-list-item--selected {
+    background-color: #dbeafe !important;
+    color: #1f2937 !important;
+}
+
+::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) .mdc-floating-label {
+    font-size: 14px;
+}
+
+::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) .mdc-line-ripple::before,
+::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) .mdc-line-ripple::after {
+    border-bottom-color: #5e72e4 !important;
+}
+
+.menu-item-button {
+    display: flex;
+    flex-direction: row-reverse;
+    background: #ffffff;
+    border: 1px solid #e3e6f0;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #5a5c69;
+    font-size: 14px;
+    font-weight: 500;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    min-width: 140px;
+    transition: all 0.2s ease;
+}
+
+.menu-item-button:hover {
+    background: #f8f9fc;
+    border-color: #5e72e4;
+    color: #5e72e4;
+    box-shadow: 0 2px 8px rgba(94, 114, 228, 0.15);
+}
+
+button.menu-item-button[aria-expanded="true"] {
+    background-color: #eef2ff;
+    border-radius: 6px;
+}
+
+.time-span {
+    height: 35px;
+    width: fit-content;
+    border: 1px solid #BBC3D3;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    position: relative;
+    color: #434343;
+}
+
+.time-span .mat-icon {
+    margin-bottom: 5px;
+}
+
+.time-span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 13px;
+    cursor: pointer;
+}
+
+.time-span span {
+    margin-left: 7px;
+    font-weight: 400;
+}
+
+.time_span_drp {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    position: absolute;
+    height: 189px;
+    width: 320px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    margin-top: 8px;
+    z-index: 10;
+    right: 0px;
+    padding-top: 12px;
+    top: 30px;
+}
+
+.time-span:hover {
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.time-span-open {
+    box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.2);
+}
+
+.time_span_drp_height {
+    height: 258px;
+}
+
+.date-filter-section {
+    display: flex;
+}
+
+.adjust-time-span {
+    position: relative;
+}
+
+::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+    background-color: unset !important;
+}
+
+::ng-deep .input-search {
+    background-color: #efefef;
+    border-radius: 6px;
+}
+
+::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) .mdc-floating-label {
+    font-size: 14px;
+}
+
+.report-header .mat-icon {
+    height: 18px;
+    width: 18px;
+}
+
+::ng-deep .mat-mdc-text-field-wrapper:hover .mat-mdc-form-field-focus-overlay {
+    background-color: #efefef;
+}
+
+::ng-deep .input-search .mdc-line-ripple {
+    display: none;
+}
+
+::ng-deep .input-search .mat-mdc-form-field-infix {
+    padding: 8px 0 !important;
+    min-height: 40px !important;
+}
+
+/* ::ng-deep .date-picker-input .mat-mdc-form-field-infix {
+     width: 72px;
+} */
+
+.time-span-custom {
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px;
+    gap: 16px;
+}
+
+.blue_btn {
+    background: #5e77ff !important;
+    color: #fff !important;
+}
+
+.red_btn {
+    background: #fff !important;
+    color: #000000 !important;
+}
+
+.btn.blue_btn:hover {
+    box-shadow: 0px 3px 8px 0px #98a7f6 !important;
+}
+
+.blue_btn,
+.red_btn {
+    padding: 5px 10px !important;
+    min-width: 85px !important;
+    font-family: Roboto !important;
+    font-size: 13px !important;
+    cursor: pointer;
+    font-weight: 400 !important;
+    height: 25px !important;
+    width: 84px !important;
+    border-radius: 6px;
+    border: 1px solid #d2d2d2 !important;
+    line-height: 0 !important;
+    box-shadow: none !important;
+}
+
+.btn.red_btn:hover {
+    box-shadow: 0px 3px 8px 0px rgba(171, 171, 171, 0.5);
+}
+
+.bottom_section {
+    display: flex;
+    justify-content: flex-end;
+    padding: 12px 16px;
+    gap: 8px;
+}
+
+::ng-deep .mat-datepicker-content-container {
+    background-color: #fff !important;
+    box-shadow: 0px 3px 8px 0px rgba(171, 171, 171, 0.5);
+}
+
+/* ::ng-deep .date-picker-input .mdc-text-field{
+    padding-left: 0 !important;
+} */
+
+::ng-deep .ag-ltr .ag-cell {
+    padding: 12px !important;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: rgb(131, 146, 171);
+    top: 10%;
+    border: unset !important;
+}
+
+::ng-deep .ag-ltr .ag-row:hover {
+    background: rgb(191 191 194 / 15%);
+}
+
+.ag-theme-quartz {
+    --ag-header-background-color: #f9fafb;
+    --ag-header-foreground-color: #374151;
+    --ag-header-height: 48px;
+    --ag-row-height: 44px;
+    --ag-font-size: 14px;
+    --ag-font-family: 'Inter', sans-serif;
+    --ag-border-color: #e5e7eb;
+
+    /* Argon-style tweaks */
+    --ag-header-background-color: #ffffff;
+    --ag-header-foreground-color: #344767;
+    --ag-odd-row-background-color: #f8f9fa;
+    --ag-row-hover-color: #f6f9fc;
+    --ag-row-border-color: #e9ecef;
+    --ag-border-color: #e9ecef;
+    --ag-font-size: 13px;
+    --ag-row-height: 48px;
+
+    border-radius: 12px;
+    box-shadow: 0 20px 27px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e9ecef;
+
+    .ag-header-cell-label {
+        font-weight: 600;
+        letter-spacing: 0.3px;
+    }
+
+    .ag-row-hover {
+        background-color: #f3f4f6 !important;
+    }
+
+    .ag-row-selected {
+        background-color: #dbeafe !important;
+    }
+}
+
+/* Argon header styles */
+:host ::ng-deep .ag-theme-quartz .ag-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e9ecef;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-header-cell,
+:host ::ng-deep .ag-theme-quartz .ag-header-group-cell {
+    height: 48px !important;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-header-cell-label {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #344767;
+}
+
+/* Argon cell spacing and vertical separators */
+:host ::ng-deep .ag-theme-quartz .ag-cell {
+    padding: 12px 16px !important;
+    border-color: #e9ecef !important;
+}
+
+/* Zebra rows */
+:host ::ng-deep .ag-theme-quartz .ag-center-cols-container .ag-row:nth-child(odd) .ag-cell {
+    background-color: #ffffff;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-center-cols-container .ag-row:nth-child(even) .ag-cell {
+    background-color: #f8f9fa;
+}
+
+/* Hover row */
+:host ::ng-deep .ag-theme-quartz .ag-row-hover .ag-cell {
+    background-color: #f6f9fc !important;
+}
+
+/* Wrap grid like a card */
+:host ::ng-deep .ag-theme-quartz .ag-root-wrapper {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 27px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e9ecef;
+}
+
+/* Sticky header with rounded top corners */
+:host ::ng-deep .ag-theme-quartz .ag-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: #ffffff;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-root-wrapper {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Chip style for type column */
+:host ::ng-deep .ag-theme-quartz .cell-chip {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 9999px;
+    background: #eef2ff;
+    color: #344767;
+    border: 1px solid #dbeafe;
+}
+
+/* Amount emphasis */
+:host ::ng-deep .ag-theme-quartz .cell-amount {
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Hover polish */
+:host ::ng-deep .ag-theme-quartz .ag-row:hover .ag-cell {
+    background-color: #f6f9fc !important;
+}
+
+:host ::ng-deep .mat-mdc-menu-panel {
+    border-radius: 10px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18) !important;
+    padding: 4px 0 !important;
+}
+
+:host ::ng-deep .mat-mdc-menu-item.mdc-list-item {
+    border-radius: 6px;
+    margin: 2px 4px;
+}
+
+:host ::ng-deep .mat-mdc-menu-item.mdc-list-item:hover {
+    background-color: #eef2ff !important;
+}
+
+:host ::ng-deep .mat-mdc-menu-item[aria-selected="true"],
+:host ::ng-deep .mat-mdc-menu-item.mdc-list-item.mdc-list-item--selected {
+    background-color: #dbeafe !important;
+    color: #1f2937 !important;
+}
+
+/* Author cell layout */
+:host ::ng-deep .ag-theme-quartz .cell-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+:host ::ng-deep .ag-theme-quartz .cell-author .avatar {
+    height: 36px;
+    width: 36px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #5e72e4, #825ee4);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    overflow: hidden;
+}
+
+:host ::ng-deep .ag-theme-quartz .cell-author .avatar-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+:host ::ng-deep .ag-theme-quartz .cell-author .meta .name {
+    font-weight: 700;
+    color: #344767;
+}
+
+:host ::ng-deep .ag-theme-quartz .cell-author .meta .sub {
+    font-size: 12px;
+    color: #8392AB;
+}
+
+/* Function cell */
+:host ::ng-deep .ag-theme-quartz .cell-function .role {
+    font-weight: 600;
+    color: #344767;
+}
+
+:host ::ng-deep .ag-theme-quartz .cell-function .sub {
+    font-size: 12px;
+    color: #8392AB;
+}
+
+/* Alignment helpers */
+:host ::ng-deep .ag-theme-quartz .cell-center {
+    text-align: center;
+}
+
+:host ::ng-deep .ag-theme-quartz .cell-right {
+    text-align: right;
+}
+
+/* Status badges */
+:host ::ng-deep .ag-theme-quartz .status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+:host ::ng-deep .ag-theme-quartz .badge-online {
+    background: #2dce89;
+    color: #fff;
+}
+
+:host ::ng-deep .ag-theme-quartz .badge-offline {
+    background: #8392AB !important;
+    color: #fff !important;
+}
+
+/* Action link */
+:host ::ng-deep .ag-theme-quartz .action-link {
+    color: #5e72e4;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:host ::ng-deep .ag-theme-quartz .action-link:hover {
+    text-decoration: underline;
+}
+
+/* Compact table adjustments */
+:host ::ng-deep .ag-theme-quartz {
+    --ag-row-height: 44px;
+    --ag-header-height: 44px;
+    --ag-font-size: 13px;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-cell {
+    padding: 8px 12px !important;
+}
+
+/* Country flag chip */
+:host ::ng-deep .ag-theme-quartz .flag-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #f6f9fc;
+    border: 1px solid #e9ecef;
+}
+
+:host ::ng-deep .ag-theme-quartz .flag-chip .flag {
+    font-size: 16px;
+    line-height: 1;
+}
+
+:host ::ng-deep .ag-theme-quartz .flag-chip .flag-code {
+    color: #344767;
+    font-weight: 600;
+}
+
+/* Controls cell icon buttons */
+:host ::ng-deep .ag-theme-quartz .controls-cell {
+    display: inline-flex;
+    gap: 8px;
+}
+
+:host ::ng-deep .ag-theme-quartz .ctrl-btn {
+    height: 32px;
+    width: 32px;
+    border-radius: 50%;
+    border: 1px solid #e9ecef;
+    background: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: box-shadow 0.15s ease, background 0.15s ease;
+}
+
+:host ::ng-deep .ag-theme-quartz .ctrl-btn:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    background: #f6f9fc;
+}
+
+:host ::ng-deep .ag-theme-quartz .ctrl-btn.neutral {
+    color: #344767;
+}
+
+:host ::ng-deep .ag-theme-quartz .ctrl-btn.danger {
+    color: #e53e3e;
+    border-color: #fed7d7;
+}
+
+/* Modern date range input styling */
+:host ::ng-deep .time_span_drp .date-picker-input .mat-mdc-text-field-wrapper {
+    border-radius: 10px !important;
+    background: #f8fafc !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input .mat-mdc-form-field-infix {
+    padding: 10px 12px !important;
+    min-height: 42px !important;
+    width: 220px;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input .mat-mdc-form-field-icon-suffix {
+    color: #344767 !important;
+}
+:host ::ng-deep .time_span_drp .date-picker-input .mat-mdc-form-field-icon-suffix:hover {
+    color: #51607d !important;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input input::placeholder {
+    color: #94a3b8 !important;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input .mdc-line-ripple {
+    display: none !important;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input .mat-mdc-form-field-focus-overlay {
+    opacity: 0 !important;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input .mdc-text-field--focused {
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+    border-color: #6366f1 !important;
+}
+
+/* Spacing between From / To inputs */
+:host ::ng-deep .time-span-custom .date-picker-input {
+    flex: 1;
+}
+
+:host ::ng-deep .time-span-custom {
+    gap: 12px;
+}
+
+:host ::ng-deep .time_span_drp .mat-date-range-input-inner {
+    text-align: left;
+}
+
+:host ::ng-deep .time_span_drp .mat-date-range-input-separator {
+    color: #94a3b8;
+    padding: 0 6px;
+}
+
+.actions .nav-btn {
+    height: 36px;
+    width: 36px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.actions .nav-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.actions .nav-btn:active {
+    transform: translateY(1px);
+}
+
+.actions { display: flex; align-items: center; }
+.nav-pill {
+    display: inline-flex;
+    align-items: center;
+    /* gap: 12px; */
+    padding: 8px 12px;
+    /* background: #ffffff; */
+    border-radius: 12px;
+    /* box-shadow: 0 10px 20px rgba(0,0,0,0.08); */
+}
+ .nav-btn.pill {
+     height: 36px;
+     width: 36px;
+     border-radius: 50%;
+     border: none;
+     background: transparent;
+     color: #344767;
+     position: relative;
+     transition: all 0.2s ease;
+ }
+ .nav-btn.pill:hover { 
+     background: rgba(94,114,228,0.08); 
+     box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+     transform: translateY(-1px);
+ }
+ .nav-btn.pill:first-child { background: rgba(255, 206, 0, 0.25); border-radius: 50%; }
+ .nav-btn.pill:first-child:hover { 
+     background: rgba(255, 206, 0, 0.35); 
+     box-shadow: 0 4px 12px rgba(255, 206, 0, 0.3);
+     transform: translateY(-1px);
+ }
+
+ /* Tooltip styles */
+ .nav-btn.pill::after {
+        content: attr(title);
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(255 255 255 / 80%);
+    color: #020202;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease;
+    z-index: 1000;
+    pointer-events: none;
+ }
+ .nav-btn.pill::before {
+     content: '';
+     position: absolute;
+     bottom: -9px;
+     left: 50%;
+     transform: translateX(-50%);
+     border: 4px solid transparent;
+     border-bottom-color: rgb(255 255 255 / 80%);
+     opacity: 0;
+     visibility: hidden;
+     transition: all 0.2s ease;
+     z-index: 1000;
+     pointer-events: none;
+ }
+ .nav-btn.pill:hover::after,
+ .nav-btn.pill:hover::before {
+     opacity: 1;
+     visibility: visible;
+ }
+
+::ng-deep .ag-root-wrapper {
+    margin: 0 24px;
+    margin-bottom: 0 !important;
+}
+
+/* Filtered row highlighting */
+::ng-deep .ag-theme-quartz .filtered-row {
+    background-color: rgba(94, 114, 228, 0.1) !important;
+    border-left: 4px solid #5e72e4 !important;
+}
+
+::ng-deep .ag-theme-quartz .filtered-row:hover {
+    background-color: rgba(94, 114, 228, 0.15) !important;
+}
+
+::ng-deep .ag-theme-quartz .filtered-row .ag-cell {
+    background-color: transparent !important;
+}
+
+/* Dropdown menu item styling */
+::ng-deep .mat-mdc-menu-item {
+    display: flex !important;
+    align-items: center !important;
+    padding: 8px 16px !important;
+    min-height: 40px !important;
+    background-color: #fff !important;
+}
+
+::ng-deep .mat-mdc-menu-item .check-icon {
+    margin-right: 12px !important;
+    color: #5e72e4 !important;
+    font-size: 18px !important;
+    width: 18px !important;
+    height: 18px !important;
+}
+
+::ng-deep .mat-mdc-menu-item.selected {
+     color: #fff !important;
+    font-weight: 500 !important;
+    background-color: #5e72e4 !important;
+    margin: 2px;
+    padding: 16px;
+    border-radius: 5px
+}
+
+::ng-deep  .mat-mdc-menu-content, .mat-mdc-menu-content .mat-mdc-menu-item .mat-mdc-menu-item-text {
+    color: #8594ac !important;
+}
+
+::ng-deep .mat-mdc-menu-item.selected:hover {
+    background-color: rgba(94, 114, 228, 0.12) !important;
+}
+
+::ng-deep .mat-mdc-menu-item:hover {
+    background-color: rgba(94, 114, 228, 0.05) !important;
+}
+
+/* Ensure AG Grid corners are rounded and content is clipped */
+.grid {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+:host ::ng-deep .ag-theme-quartz {
+    border-radius: 8px !important;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-root-wrapper {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-root {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-root-wrapper-body {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-header-viewport {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    overflow: hidden;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-body-viewport {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    overflow: hidden;
+}
+
+:host ::ng-deep .ag-theme-quartz .ag-center-cols-viewport {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    overflow: hidden;
+}
+
+::ng-deep .ag-header,
+::ng-deep .ag-root-wrapper{
+    border: unset !important;
+}
+
+::ng-deep .ag-root-wrapper{ 
+    border-radius: 12px;
+}
+
+::ng-deep .ag-row-animation .ag-row {
+border-bottom: 0.0625rem solid rgb(222, 226, 230) !important;
+}
+
+::ng-deep .ag-icon.ag-icon-desc,
+::ng-deep .ag-icon.ag-icon-asc,
+::ng-deep .ag-icon.ag-icon-filter {
+    color: rgb(131, 146, 171);
+}
+
+::ng-deep .ag-header-cell-sortable .ag-header-cell-label {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(131, 146, 171);
+}
+
+::ng-deep .flag-chip .flag {
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+:host ::ng-deep .time_span_drp .date-picker-input .mdc-floating-label--float-above {
+  transform: translateY(-8px) scale(0.85) !important;
+  color: #94a3b8 !important;
+}
+:host ::ng-deep .time_span_drp .date-picker-input .mdc-text-field:not(.mdc-text-field--disabled) .mdc-floating-label {
+  color: #94a3b8 !important;
+}
+:host ::ng-deep .time_span_drp .date-picker-input input::placeholder { opacity: 1 !important; }
+
+::ng-deep .mat-datepicker-toggle .mat-mdc-icon-button svg {
+    fill: #8392ab;
+}
+
+::ng-deep .mat-calendar-controls {
+    background: #5e72e4;
+    border-radius:6px;
+}
+
+::ng-deep .mat-mdc-icon-button svg,
+::ng-deep .mat-calendar-header .mat-calendar-arrow {
+   fill: #fff;
+}
+
+::ng-deep .menu-item-button.mat-mdc-button .mdc-button__label {
+    color: #434343 !important;
+    font-weight: 400;
+}
+
+::ng-deep .mat-calendar-period-button .mdc-button__label {
+    color: #fff !important;
+}
+
+::ng-deep .mat-calendar-body-today:not(.mat-calendar-body-selected):not(.mat-calendar-body-comparison-identical) {
+   border-color: #5e72e4 !important;
+    background: #5e72e4 !important;
+    color: #fff;
+}
+
+::ng-deep .mat-mdc-menu-content {
+    min-height: 78px;
+    max-height: 200px;
+    width: 200px;
+    margin-top: 0px;
+    background: #fff;
+}
+
+::ng-deep .mat-mdc-menu-item.selected:hover {
+    color: #fff !important;
+    font-weight: 500 !important;
+    background-color: #5e72e4 !important;
+}
+
+.toolbar h2 {
+    font-size: 36px;
+    font-family: sans-serif;
+}
+
+/* Custom header component styling */
+::ng-deep .custom-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 8px;
+}
+
+::ng-deep .header-title {
+    font-weight: 600;
+    color: #344767;
+    font-size: 14px;
+}
+
+::ng-deep .header-actions {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+::ng-deep .header-btn {
+    width: 24px;
+    height: 24px;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+::ng-deep .header-btn:hover {
+    background: rgba(94, 114, 228, 0.1);
+    transform: scale(1.1);
+}
+
+::ng-deep .nested-trigger:hover .mat-mdc-menu-submenu-icon {
+    fill:  #fff !important;
+}
+
+::ng-deep .header-btn img {
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+}
+
+::ng-deep .header-btn:hover img {
+    opacity: 1;
+}
+
+/* Nested menu styling */
+::ng-deep .nested-menu {
+    min-width: 200px !important;
+}
+
+::ng-deep .nested-trigger {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 8px 16px !important;
+    min-height: 40px !important;
+    background-color: #fff !important;
+    position: relative !important;
+}
+
+::ng-deep .nested-trigger:hover {
+    background-color: #5e72e4 !important;
+    color: #fff !important;
+}
+
+::ng-deep .nested-arrow {
+    font-size: 16px !important;
+    width: 16px !important;
+    height: 16px !important;
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+::ng-deep .sub-menu {
+    margin-left: 8px !important;
+    margin-top: -8px !important;
+    min-width: 180px !important;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.15) !important;
+    border-radius: 6px !important;
+}
+
+::ng-deep .sub-menu .mat-mdc-menu-item {
+    padding: 8px 16px !important;
+    min-height: 36px !important;
+    font-size: 14px !important;
+    background-color: #fff !important;
+}
+
+::ng-deep .sub-menu .mat-mdc-menu-item:hover {
+    background-color: rgba(94, 114, 228, 0.08) !important;
+    color: #5e72e4 !important;
+}
+
+::ng-deep .sub-menu .mat-mdc-menu-item.selected {
+    background-color: #5e72e4 !important;
+    color: #fff !important;
+    font-weight: 500 !important;
+}
+
+::ng-deep .cdk-overlay-connected-position-bounding-box {
+    transform: translate(0px, 2px);
+}
+
+::ng-deep .sub-menu .mat-mdc-menu-item-text{
+    font-weight: 400;
+}

@@ -1,1 +1,10 @@
 /* You can add global styles to this file, and also import other style files */
+@import "ag-grid-community/styles/ag-grid.css";
+@import "ag-grid-community/styles/ag-theme-quartz.css";
+
+.p-3 {
+  padding: 1rem;
+}
+/* Two-tone page background: top band + light body */
+html, body { height: 100%; }
+body { margin: 0; font-family: Inter, Roboto, "Helvetica Neue", sans-serif; background: linear-gradient(180deg, #5e72e4 0, #5e72e4 260px, #f5f7fb 460px); }
