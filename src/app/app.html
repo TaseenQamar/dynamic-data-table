@@ -6,10 +6,6 @@
     </div>
     <div class="actions">
       <div class="nav-pill">
-        <button class="refresh nav-btn pill" (click)="reloadData()" title="Reload">
-          <!-- <img src="assets/refresh.png" alt="reload" width="36" height="36" /> -->
-          <mat-icon>refresh</mat-icon>
-        </button>
         <button class="nav-btn pill" (click)="clearFilters()" title="Clear Filters">
           <img src="assets/undo (1).png" alt="clear" width="32" height="32" />
         </button>
@@ -141,6 +137,12 @@
           <img src="assets/sync.png" alt="Sync" width="36" height="36" />
         </button> -->
 
+        <button class="time-span margin-right-8" (click)="reloadData()">
+          <img src="assets/refresh.png" width="20" height="20" />
+          <span> Refresh </span>
+           <button class="refresh nav-btn pill" (click)="reloadData()" title="Reload">
+        </button>
+        </button>
         <button class="time-span margin-right-8" (click)="reloadData()">
           <img src="assets/tick.png" width="20" height="20" />
           <span> Sync </span>
